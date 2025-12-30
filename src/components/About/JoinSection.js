@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-
 export default function JoinSection() {
   return (
     <section className="flex justify-center  py-10 px-4">

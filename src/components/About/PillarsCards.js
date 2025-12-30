@@ -7,6 +7,7 @@ const montserrat = Montserrat_Alternates({
   weight: ["400", "500", "600", "700"],
 });
 
+
 const pillars = [
   {
     number: "Pillar 01",

@@ -13,6 +13,9 @@ export const metadata = {
   title: "CSO",
   description:
     "Building a foundation of knowledge, opportunity, and empowerment through four transformative initiatives.",
+  icons: {
+    icon: "/CSO-FAVICON.svg",
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -21,7 +24,6 @@ export default function RootLayout({ children }) {
       <body className={roboto.className}>
         <Header />
         <main className="main-content">{children}</main>
-
         <Footer />
       </body>
     </html>

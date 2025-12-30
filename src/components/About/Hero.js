@@ -8,6 +8,7 @@ const montserrat = Montserrat_Alternates({
   weight: ["400", "500", "600", "700"],
 });
 
+
 export default function Hero() {
   return (
     <section className="relative md:flex items-end px-4 min-h-screen md:min-h-160 lg:min-h-200 xl:min-h-screen bg-gray-50 overflow-hidden pb-10 md:pb-16 lg:pb-28">
